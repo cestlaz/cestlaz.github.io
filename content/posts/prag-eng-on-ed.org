@@ -1,0 +1,90 @@
+---
+title: Pragmatic Engineer podcast on CS Education
+date: 2026-11-26T11:20:40-04:00
+tags:
+- curriculum
+- AI
+categories:
+- curriculum
+draft: false
+---
+
+A couple of weeks ago a listened to [[https://newsletter.pragmaticengineer.com/p/software-engineering-at-google-and
+][this]] episode of The Pragmatic Engineer podcast. It featured Titus Winters, now at Adobe. Much of the podcast was on software engineering but a decent chunk was on CS Education so that's what I'll write up here.
+
+The whole episode is an easy, engaging listen so I recommend taking the time to check it out.
+
+For most of the first part, the only education reference was when the host noted that Winters was part of the group that updated the ACM/IEEE undergraduate CS curriculum guidelines. It was noted that he was the only tech professional directly involved.
+
+It was a quick comment but worth some thought. The ACM/IEEE guidelines don't really mean anything to the big boys. MIT, CMU, and so on can basically teach what they want however they want and it will be accepted as good. For "lower tier" and smaller schools, however, following the guidelines provides both structure and cover so, assuming one basically agrees with the specifics, they're important.
+
+So, should they have had more professionals involved? I don't know. Probably depends. I'm guessing there were, instead a lot of college faculty members involved. Is that better?
+
+In my experience, tech professionals know what they personally need but they don't know about education. I was once in a meeting in New York City Hall and a NYC Tech company VP Engineering wondered why students were not learning Ruby, the hot language du jour. I had to explain that if we were, than in five years, he'd probably be back asking why we're not teaching the next hotness. This goes back to my last post about teaching concepts, not tools.
+
+Tech people know what they want the end product to look like but not necessarily how to get there.
+
+Still, one doesn't sound like enough. I know a lot of tech professionals and someone working in the startup world has a very different view than someone at a FAANG, same for someone at a big Bank or for tech in another area. Each only sees their own experience so you really need to find professionals who can cut across multiple slices of the tech sector and of course it's even better if they have a clue on education.
+
+Of course having only or mostly college faculty isn't necessarily better. Faculty generally don't know what's really needed once kids graduate. I've also met many faculty members who know one or two people in the professional world so their view of a tech professional is very narrow and skewed.
+
+And of course, research faculty are not really trained as educators but rather as researchers so they also don't necessarily know how to get from incoming freshman to graduate.
+
+I can't fault the ACM or IEEE because forming a committee to build a single set of curricular guidelines is tough. There are some faculty members who understand the workplace and some professionals who have some insight into education but to be honest, not all that many. This problem presents itself whenever a full college or K12 curriculum is built or revised or when standards are created or reworked. It's just a tough job.
+
+Later, when they got to the education stuff, it was agreed that the undergraduate curriculum had to be reworked in this day of AI. That said, some, maybe all of their issues were just as true 10+ years ago. Colleges, in spite of many faculty members trying, are still doing largely what the did when I was an undergrad. Sure, a few requirements have changed here and there but by and large, programs as a whole still don't acknowledge that most CS majors are there not as a first step towards a PhD but rather for a marketable skill (for better or worse).
+
+Winters' imediately mentioned the fundamentals. We still need to teach them. His important point though was that nobody can seem to agree as to what those fundamentals should be.
+
+He used Linked Lists as an example. Back in the day, we all had to implement a linked list. He questioned if that was really important anymore, his belief is that maybe it isn't.
+
+I'm not sure.
+
+When a student creates a linked list, sure, it drives home the actual data structure and helps build an understanding of the difference between say a linked list and using an array but building a linked list from scratch also
+
+- develops a better understanding of reference vs values and pointers
+- helps understand memory management (depending on the language)
+- teaches how to start building abstracted functionality (think like a list library)
+- and of course, further develops coding and problem solving skills.
+
+Now, you may or may not think all of these things are important but if you go down the list of everything students write from scratch in CS0 through CS3 you'll find some things you want to throw away and some that are non negotiable keepers.
+
+Do you need to write all the sorts anymore? Bubble, insertion, selection, merge, quick? Or maybe just one or two or even none?
+
+Developing the mergesort teaches the concept of divide and conquer - that goes well beyond teaching the mechanics of mergesort - that's generic problem solving. Do we have to memorize the big-O charts? probably not but I think we do need students to have a feel for decisions that affect time and space complexity.
+
+We need to teach more problem solving not less so maybe that's a keeper.
+
+If you look back over the past 30 years you can actually find fallout from decisions like these. Not univeral or earth shaking fallout but still.
+
+Way back in the day, the APCS exam changed from C++ to Python. Similarly, many colleges replaced their CS1/CS2 languages with Java. This notably removed memory management from CS1 and CS2. There were a number of arguments about it at the time. I remember a point and counterpoint section in the Communications of the ACM back then between Owen Astrachan and Robert Dewar specifically on the subject.
+
+Now, you can make a case for either position but the problem really wasn't about CS1/CS2 at all, the problem came up because memory management was never reinserted in a number of programs and so we were left with a hole in an undergraduate's CS education, at least at those institutions. Nowadays you might say that understanding memory management isn't important but I don't think many people would have argued that at the time.
+
+In any event, it would be great if the community had more and more visible discussions as to what the fundamentals should be and it would be even better if was could develop a community that included both educators and professionals.
+
+Winters also spoke about how it was important to use AI to better yourself and not as a crutch and that AI has had an interesting effect on undergrads as a whole. From his experience, the top students are overall doing better as a result of AI, the bottom as well (because at least with it they can do something) but the middle is suffering. This jive's somewhat with what a tech professional friend of mine has seen and I wrote about [[https://cestlaz.zamansky.net/posts/the-new-entry-level/][a few posts ago]] though part of what Winters referred to was AI based tutors which, while they can be great, also have a darker side. 
+
+When talking about how he'd redseign things, Winters talked more about focussing on process not product. Look at student prompts and tests for instance. This is not new - many teachers have long tried to promote project based learning and using formative assessments along the way.
+
+Great thought but who has the time.
+
+If I had a dozen kids in class and could dictate my curriculum and pace, sure, I could do it but with 34+ and 40 minute classesin in high school or 50, 100, or maybe a few hundred in college at a time, I don't see it happening.
+
+For a final thought on his design, Winters advocated starting without AI in CS0 but then moving to open ended projects. He also noted that part of the process had to be students working with and critiquing each other.
+
+This is all good stuff but I'd probably say that just CS0 without AI might not be enough. There's a line somewhere and a transition but I'd have to think further about where that is. It of course, depends on what I define as fundamental and also on the reality of what students will and won't do and use outside of class.
+
+Winters ended the podcast with some very good advice. To succeed, don't copy what everone else is doing. Follow your passion.
+
+Nice podcast. I've never met Titus Winters but he certainly sounds like an interesting guy and he certainly raised some valid questions and made many good points.
+
+Give a listen. Here's the link again: [[https://newsletter.pragmaticengineer.com/p/software-engineering-at-google-and
+][link]]
+
+
+
+
+
+
+
