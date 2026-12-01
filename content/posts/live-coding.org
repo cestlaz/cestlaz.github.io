@@ -1,6 +1,6 @@
 ---
 title: Live Coding
-date: 2026-11-29T15:20:45-04:00
+date: 2026-12-01T15:20:45-04:00
 tags:
 - pedagogy
 - coding
