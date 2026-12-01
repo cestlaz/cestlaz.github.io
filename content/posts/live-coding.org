@@ -9,6 +9,14 @@ categories:
 draft: true
 --- 
 
+Time to get back to those teaching techniques Alfred Thompson went over at his [[https://blog.acthompson.net/2026/11/csta-new-york-conference-2026.html][CSTA-NY talk]] a few weeks ago.
+
+This time, live coding.
+
+Live coding, is well, coding live - writing programs live in front of a studio audience - that is, your class.
+
+Of course, 
+
 
 not just
 
