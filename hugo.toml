@@ -60,8 +60,8 @@ gtag = "G-VPZ5Z7DJ45"
 unsafe = true # true | false; Enable unsafe mode to have a better experience
 
 [markup.highlight]
-style = 'base16-snazzy' # Highlight.js style
 
+style = 'base16-snazzy' # Highlight.js style
 [params]
     tagline = "Musings of a retired NYC Computer Science Teacher"
     customCSS = []  #Optional Customised CSS
