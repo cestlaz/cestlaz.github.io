@@ -1,8 +1,11 @@
 ---
 title: Live Coding
 date: 2026-11-29T15:20:45-04:00
-tags: 
-categories: 
+tags:
+- pedagogy
+- coding
+categories:
+- pedagogy
 draft: true
 --- 
 
