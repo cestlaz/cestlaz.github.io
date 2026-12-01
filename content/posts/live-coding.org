@@ -1,0 +1,25 @@
+---
+title: Live Coding
+date: 2026-11-29T15:20:45-04:00
+tags: 
+categories: 
+draft: true
+--- 
+
+
+not just
+
+if you teach multiple times - keep authentic, errors, jokes
+
+use with subgoals
+
+prep for interviews (talking through code)
+
+give examples like (doubel d why d is a double)
+
+do you prewrite the code (but don't cut and paste)
+
+reading a snippet or slide vs seeing typed vs seeing hand written and students transcribing
+
+
+
