@@ -6,7 +6,7 @@ tags:
 - debugging
 categories:
 - pedagogy 
-draft: true
+draft: false
 --- 
 
 Next up for teaching techniques is Rubber Duck Debugging.
