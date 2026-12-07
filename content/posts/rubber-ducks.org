@@ -1,0 +1,106 @@
+---
+title: Rubber Ducky you're the one
+date: 2026-12-07T11:37:02-04:00
+tags:
+- pedagogy
+- debugging
+categories:
+- pedagogy 
+draft: true
+--- 
+
+Next up for teaching techniques is Rubber Duck Debugging.
+
+The term seems to have been coined in the book "The Pragmatic Programmer" published in 1999 told as an annecdote about a research assistant who carried a toy rubber duck to assist in problem solving.
+
+Like the other two techniques I recently wrote about - subgoal labeling and live coding, I'm sure the basic ideas behind rubber duck debugging are far older.
+
+The premise is simple. If you have a problem, explain the problem to an inanimate object and the mere act of you going through the explanation of what you're trying to accomplish, what you're currently trying to do, what is actually happening can help lead you to a solution.
+
+It works. By explaining what's going on to someone or something else, you're forced to slow down which gets you to examine what you're saying and what you're doing.
+
+Forget talking to a duck, how many times have you had students ask you for help and rapid fire tell you what they think they want to happen but not really pay attention to what's going on.
+
+I've had that conversation countless times.
+
+Student: My program isn't working.
+
+Me: What do you want it to do?
+
+Student: I want the object to stop when it gets to the right side of the screen.
+
+Me: what is it doing?
+
+Student: It isn't stopping at the right side of the screen.
+
+Me: But what is it doing (or what is the code having it do)?
+
+Student: It isn't stopping at the right side of the screen.
+
+Repeat 2 or 3 more times.
+
+Finally, the student slows down, looks at the code and what it's *actually telling the computer to do*.
+
+Student: Oooohhhh!!!! The if statment says ~if x=320~ but my loop is incrementing by 2 so it's going from 319 to 321 and misses the check.
+
+WHen they finally slow down and really look at the problem and what their code actually does, a lot of times, they can see both the problem and the solution.
+
+The idea behind rubber duck debugging has gotten pretty popular and small toy ducks are common giveaways at CS Ed events. As such many teachers who use the technique use a variation of each student having a small toy rubber duck. Alfred Thompson chronicles some of the ways current teachers deploy ducks in this [[https://blog.acthompson.net/2026/11/rubber-duck-debugging.html][post]].
+
+As I was experimenting with this basic idea prior to ducks coming in to the picture, I used a slightly different tack.
+
+I came up with the idea myself and I'm sure many other teachers did as well. I knew that with 34 or more kids per class there was no way to get around to all of the kids with questions during lab time. I knew that when I talked out problems it helped so figured why not have them talk it out to someone else when I wasn't available. 
+
+Meet Sal.
+
+#+ATTR_HTML: :width 500
+#+CAPTION: Sal
+[[/images/misc/sal.jpg]]
+
+Sal's been a member of the family since my college days. Some time in the mid to mid late nineties I brought Sal into my classroom and introduced him either as a TA or student teacher. I forget which. If a student had a question, they first had to go to Sal and talk to him. It worked reasonably well but had some downsides. I liked that I could see students go to consult with Sal - that gave me more information about the student and the class. The downside was that they had to get up and leave their workstation so they couldn't talk to Sal while simultaneously referring to their code. Still, it was a net positive and also added some additional color to the class. Still it wasn't a slam dunk and at some point I had to bring Sal home. 
+
+A number of years later, a former student showed up to visit with a gift.
+
+Bucky.
+
+#+ATTR_HTML: :width 500
+#+CAPTION: Bucky
+[[/images/misc/bucky.jpg]]
+
+Bucky was became our new TA.
+
+Once again, students could consult with someone besides me in class.
+
+#+ATTR_HTML: :width 500
+#+CAPTION: Consulting
+[[/images/misc/bucky-consult-blurred.jpg]]
+
+And I made sure that Bucky commuted home safely.
+
+#+ATTR_HTML: :width 500
+#+CAPTION: Heading home
+[[/images/misc/bucky-bike.jpg]]
+
+I think if I were still in the classroom today, I'd probably still have Bucky or something similar but it would be more of a prop and go with individual avatars of some sort.
+
+A final thought I had with these past three teaching technique posts is that even though they are all taught now as "standard" techniques, I and others developed them due to necessity. Not enough teacher to go around? Talk to the duck (or skeleton or wild thing). Need to give an outline to help guide kids? Do it in comments. Don't want to reveal it all at once? Live code.
+
+Another one was pair programming. I mean, when has any teacher had enough working stations in their class for all students?
+
+So, one more post to come int he series but that'll be a short one.
+
+I'll leave you all with this. I guess it's not really appropriate because Hoots is telling Ernie to put down the ducky but I still like it better than Ernie's original. 
+
+#+begin_export html
+<iframe width="560" height="315" src="https://www.youtube.com/embed/acBixR_JRuM?si=8foBHPuwsZNaaUoN" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+#+end_export
+
+Pragmatic Programmer by Andrew Hunt and David Thomas in 1999. Annecdote 
+
+
+
+
+
+
+
+
