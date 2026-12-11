@@ -1,0 +1,79 @@
+---
+title: Parsons Problems
+date: 2026-12-10T16:52:48-04:00
+tags:
+- pedagogy
+categories:
+- pedagogy
+- assessments
+draft: false
+--- 
+
+I wanted to write a post about my place in the community now as a retiree but figured I should probably finish out with the fourth pedagogical technique covered in Alfred's talk.
+
+That technique?
+
+Parson's problems.
+
+I'm guessing this will be a short one since I never used Parsons problems all that much.
+
+Actually, I think, like with the other techniques, I used them before they officially existed as I'm sure did others but more on that in a bit.
+
+Parsons problems, described [[https://en.wikipedia.org/wiki/Parsons_problem
+][here]] are, quite simply put, scrambled code fragments.
+
+For example, you might have the following code (generated for me by our new AI overlords):
+
+{{< highlight java "linenos=inline, hl_Lines=1-3" >}}
+y = temp;
+temp = x;
+y = x;          // ← distractor (not needed)
+int x = 3;
+x = y;
+int temp = 0;
+int y = 5;
+{{< /highlight >}}
+
+with the stated goal that you want the code fragment to swap the values in the variables x and y. The student solution should look like this
+
+{{< highlight java "linenos=inline, hl_Lines=1-3" >}}
+int x = 3;
+int y = 5;
+int temp = 0;
+temp = x;
+x = y;
+y = temp;
+{{< /highlight >}}
+
+
+That's basically it.
+
+I'm pretty sure I used them very early on in my CS teaching as assessments, that is on tests. Part of an exam would have a scrambled CS section. I felt at the time that the scrambled code would provide some level of scaffolding for the exam so if a student was really struggling, they wouldn't be stuck just staring at a prompt and not being able to write any code.
+
+The name Parsons problems was coined in 2006 and I was doing this in the late 1990s. I was just copying from other subject areas scrambled paragraphs in a language class or I even saw it as a geometry proof type exercise.
+
+I do recall that I didn't use the technique much though. I didn't see a difference in results with my students by just using them on exams and to be honest, with the technology as it was, they weren't super practical.
+
+Remember - this was before we had computers hooked up to projectors in every room. So, it would mean that I would have to prepare sheets in advance - not really conducive to my lazy last minute workflow and on top of that copying services also weren't that available. It would have to be handwrite the scramble on the board every time.
+
+Didn't work for me.
+
+By the time technology caught up, I had plenty of other tricks in my toolbox though I did periodicaly come back to Parsons Problems way late in my career.
+
+Now, I don't want anyone to think that because I didn't use them that they aren't worthwhile. Research shows that there is some correlation between using Parsons Problems and writing code from scratch and even though I'm generally skeptical of education research, much of this work was done by some of the handful of people I really respect. It was mostly a technology and personal choice situation.
+
+Nowadays, tooling is much better. Online textbooks like those provided by [[https://landing.runestone.academy/][Runestone Academy]] have the problems right there in the texts. 
+
+I even found [[
+https://runestone.academy/ns/books/published/overview/Assessments/parsons.html][this]] section in their own overview section for authors.
+
+There are also other tools online to make it easy to use Parsons Problems in and out of classes.
+
+Much easier and much better than back in the day.
+
+Anyway, that's it for Parsons Problems. If you haven't tried them, check them out. For me they were never a go to like Live Coding or Subgoal Labelling but still a worthy addition to the toolkit.
+
+
+
+
+
