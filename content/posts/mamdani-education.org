@@ -12,7 +12,7 @@ draft: false
 
 Going to write about education in general today instead of a focus on CS.
 
-Chalkbet just summarized Zohran Mamdani's plans for New York City's schools. While details are somewhat scarce you can read about them [[https://www.chalkbeat.org/newyork/2026/12/16/mamdani-nyc-schools-plan-expands-algebra-and-curriculum-mandates/
+Chalkbeat just summarized Zohran Mamdani's plans for New York City's schools. While details are somewhat scarce you can read about them [[https://www.chalkbeat.org/newyork/2026/12/16/mamdani-nyc-schools-plan-expands-algebra-and-curriculum-mandates/
 ][here]].
 
 First off, Mamadani's doubling down on initiatives started by Eric Adams during the previous administration. Specifically in terms of primary math and literacy education. It seems that they will limit school choices in terms of curriculum.
