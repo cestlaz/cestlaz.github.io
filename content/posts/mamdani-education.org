@@ -1,0 +1,57 @@
+---
+title: Mamdani Education
+date: 2026-12-16T07:59:38-04:00
+tags:
+- education
+- policy
+- gen ed
+categories:
+- education
+draft: false
+--- 
+
+Going to write about education in general today instead of a focus on CS.
+
+Chalkbet just summarized Zohran Mamdani's plans for New York City's schools. While details are somewhat scarce you can read about them [[https://www.chalkbeat.org/newyork/2026/12/16/mamdani-nyc-schools-plan-expands-algebra-and-curriculum-mandates/
+][here]].
+
+First off, Mamadani's doubling down on initiatives started by Eric Adams during the previous administration. Specifically in terms of primary math and literacy education. It seems that they will limit school choices in terms of curriculum.
+
+I'm not sure if that's a good thing but an interesting note is that if it succeeds and improves outcomes, whatever that means, Mamdani will be praised no end when the truth is, the intiative was Adams. Now, I was no fan of Adams and while I have some major negative feelings towards Mamdani, the jury is out on how he leads the Department of Education but he'll get the credit because he's charismatic and will work favorable press outlets when really it would have been hum just staying the course.
+
+Same thing happened decades ago. Rudy Giuliani was lauded for lowering crime in NYC. The truth is he didn't really. Crime dropped during the start of his administration but the truth is that the drop was a result of policies and programs implemented by his predecessor, David Dinkins combined with a nationwide drop in crime.
+
+Thing is, Dinkins changes took time to take hold and to be honest, Giuliani was much more charismatic.
+
+In any event, time will tell on that.
+
+An actual initiative that Mamdani's starting is creating new themed middle schools. I'm not against this. In fact, I think it's good to have a certain number of themed schools or schools that focus on one specialty or another but when too many schools are themed, you have a problem.
+
+I saw this as a problem going back to the Bloomberg Adminsitration. Prior to that, we had large comprehensive high schools and very few small ones. The large schools were able to run robust programs with lots of electives - it was like having 10 themed schools in one :-) . The trouble was that large schools aren't good for everyone and kids fell through the cracks. We needed more small options back then.
+
+The problem was that Bloomberg basically killed all of the large schools so now you had to decide to specialize in 8th grade. You want to to bein a band or orchestra - hope you can audition in to one of the arts schools. Science kid? Gotta make it into one of the many schools with science in the name. Want both? Good luck. A small school can't support both.
+
+This is the problem when you swing the pendulum too far the other way. Bloomberg partially tried to address a need - more small schools but killed the large comprehensive high school which was devastating to arts programs across the city.
+
+What's more, a kid had to decide their "major" in 8th grade.
+
+Now, if Mamdani creates a small handful of themed middle schools then great. If they become the norm, well, I don't think a 5th grader should be deciding on a major.
+
+Another interesting initiative is that he's expanding access to algebra in the 8th grade. This is a good thing but I think we have to be careful on implementation and to see how widely it is or should be done.
+
+The plan is that if a kid scores proficient or better on the 5th grade standardized exam they'll be tracked on a path towards algebra in the 8th grade. Yes, I used that dirty word - tracked. Make of that what you will.
+
+This sounds great, logistics notwithstanding but I'm interested in seeing how this plays out for the bulk of the students. I know of a lot of high schools that start ninth graders in algebra but teach it over two years. If that's necessary for their population then those kids would not be ready for algebra in 8th grade.
+
+It's a laudable initiative but I hope someone's paying attention so we don't harm kids by either advancing them too fast or holding them back when not necessary.
+
+Another thing mentioned in the article was that the plan calls for no changes in either the specialized schools, that is Stuy, Science and the others, screened schools that partially design their own admissions criteria nor Gifted and Talented programs.
+
+On the one hand, I'm good with that overall. On the other hand, there are some loud voices who are against the SHSAT and G&T testing and I think a better plan would have been to take a school or two - either schools that are currently test schools but not protected under Hecht-Calandra or just any schools and set up an alternative admissions policy. This way, in a couple of years, this administration would have real data to see if the alternatives being proposed make sense. I think they don't but this way there'll be public data - is the Stuy test better or is the proposed alternative better.
+
+
+The last two things I'll mention from the article was that there will be an emphasis on culturally responsive teaching and also that ethnic studies would be added. I want to keep an eye here as well. I've been seeing culturally responsive initiatives since I started teaching so I largely think it's become a buzzword though I do think it makes sense to relate a classes backgrounds and experiences to the subject when appropriate. The Cultural stuff will also be interesting how they weave in ethnic studies given that when Mamdani released a map of New York highlighting the city's ethnic diversity he "somehow" omitted Jews and Italians.
+
+
+Anyway, my sense is that there might be a couple of good ideas here but mostly more of the same as from the last few administrations.
+
